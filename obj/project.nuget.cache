@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "9MF/wmWamFE=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\thewh\\Documents\\Projet PERSO\\puck-modding\\GorillaMod\\GorillaMod.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\thewh\\.nuget\\packages\\microsoft.netframework.referenceassemblies\\1.0.3\\microsoft.netframework.referenceassemblies.1.0.3.nupkg.sha512",
+    "C:\\Users\\thewh\\.nuget\\packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3\\microsoft.netframework.referenceassemblies.net48.1.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,72 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net4.8</TargetFramework>
+    <AssemblyName>GorillaMod</AssemblyName>
+    <RootNamespace>GorillaMod</RootNamespace>
+    <LangVersion>latest</LangVersion>
+    <!-- Adjust if your Puck install moves -->
+    <PuckPath>D:\SteamLibrary\steamapps\common\Puck</PuckPath>
+    <PuckManaged>$(PuckPath)\Puck_Data\Managed</PuckManaged>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- ILSpy output of the game's Puck.dll, kept for API reference only -->
+    <Compile Remove="decompiled\**\*.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="Puck">
+      <HintPath>$(PuckManaged)\Puck.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.CoreModule">
+      <HintPath>$(PuckManaged)\UnityEngine.CoreModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.PhysicsModule">
+      <HintPath>$(PuckManaged)\UnityEngine.PhysicsModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityEngine.AudioModule">
+      <HintPath>$(PuckManaged)\UnityEngine.AudioModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Texture2D.LoadImage, for decoding the gorilla-face mask PNG at runtime -->
+    <Reference Include="UnityEngine.ImageConversionModule">
+      <HintPath>$(PuckManaged)\UnityEngine.ImageConversionModule.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="Unity.Netcode.Runtime">
+      <HintPath>$(PuckManaged)\Unity.Netcode.Runtime.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- Allocator, for the FastBufferWriter used to stream the gorilla transform over named messages -->
+    <Reference Include="Unity.Collections">
+      <HintPath>$(PuckManaged)\Unity.Collections.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- For reading the keyboard (test hotkey to spawn/despawn the gorilla) -->
+    <Reference Include="Unity.InputSystem">
+      <HintPath>$(PuckManaged)\Unity.InputSystem.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <!-- The game ships a netstandard 2.1 facade; net4.8 alone only provides 2.0 -->
+    <Reference Include="netstandard">
+      <HintPath>$(PuckManaged)\netstandard.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+
+  <!-- Copy the built DLL (+ the mask image) into the game's Plugins folder after each build -->
+  <Target Name="DeployToPuck" AfterTargets="Build" Condition="Exists('$(PuckPath)')">
+    <ItemGroup>
+      <DeployFiles Include="$(TargetPath)" />
+      <DeployFiles Include="gorilla_mask.png" />
+    </ItemGroup>
+    <MakeDir Directories="$(PuckPath)\Plugins\$(AssemblyName)" />
+    <Copy SourceFiles="@(DeployFiles)" DestinationFolder="$(PuckPath)\Plugins\$(AssemblyName)" />
+    <Message Importance="high" Text="Deployed $(AssemblyName) to $(PuckPath)\Plugins\$(AssemblyName)" />
+  </Target>
+
+</Project>

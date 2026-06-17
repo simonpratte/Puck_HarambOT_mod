@@ -1,0 +1,9 @@
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\bin\Release\net4.8\GorillaMod.dll
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\bin\Release\net4.8\GorillaMod.pdb
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.csproj.AssemblyReference.cache
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.AssemblyInfoInputs.cache
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.AssemblyInfo.cs
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.csproj.CoreCompileInputs.cache
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.dll
+C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\obj\Release\net4.8\GorillaMod.pdb

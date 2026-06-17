@@ -1,0 +1,37 @@
+"workshopitem"
+{
+	"appid"		"2994020"
+	"publishedfileid"		"3745216329"
+	"contentfolder"		"C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\publish\content"
+	"previewfile"		"C:\Users\thewh\Documents\Projet PERSO\puck-modding\GorillaMod\publish\preview.png"
+	"visibility"		"0"
+	"title"		"HarambOT"
+	"description"		"HarambOT — [i]Harambe[/i] meets [i]overtime[/i]. The greatest silverback to ever live has clawed his way back from the great beyond for one sacred duty: to make sure your overtime does not drag on forever.
+
+[b]The Legend of HarambOT[/b]
+They said he was gone. They said he was never coming back. But when your match crawls into sudden-death overtime and simply refuses to die, a shadow falls across the rink. Four hundred pounds of muscle, knuckle and righteous fury come knuckle-walking onto the ice. He is HarambOT — the Destroyer of Overtime — and he has [i]strong opinions[/i] about how long this is taking.
+
+[b]What he does[/b]
+[list]
+[*] The instant overtime begins, Harambe strides onto the rink.
+[*] He locks onto a skater, winds up, and [b]charges[/b].
+[*] On impact he launches them clear across the arena and throws both arms overhead in triumph.
+[*] Then he sits. He broods. He judges you. Ten seconds later, he picks a fresh victim.
+[*] He will not rest until somebody — anybody — finally scores and ends this.
+[/list]
+
+[b]And if overtime ends in a tie?[/b]
+Then Harambe has failed the one task he was brought back to perform. A single shot rings out across the rink. He lifts his eyes to the heavens. He fades away.
+Gone too soon. [i]Again.[/i]
+
+[b]Good to know[/b]
+[list]
+[*] Puck physics are server-authoritative, so even players without the mod will see your skaters go flying. But to actually [i]witness[/i] Harambe in all his glory, everyone should install HarambOT.
+[*] On dedicated servers, admins can summon or dismiss him at any time by typing [b]!gorilla[/b] in chat.
+[*] For Practice or self-hosted server, you can also press [b]G[/b] to summon/dismiss him.)
+[*] Best enjoyed in overtime. Responsibly.
+[/list]
+
+Rest easy, big guy. The ice is yours now."
+	"changenote"		"Initial release."
+}
